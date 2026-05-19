@@ -1,0 +1,6 @@
+C:\Users\user\Desktop\magaz\MagazStore\obj\Debug\MagazStore.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\magaz\MagazStore\obj\Debug\MagazStore.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\magaz\MagazStore\bin\Debug\MagazStore.exe
+C:\Users\user\Desktop\magaz\MagazStore\bin\Debug\MagazStore.pdb
+C:\Users\user\Desktop\magaz\MagazStore\obj\Debug\MagazStore.exe
+C:\Users\user\Desktop\magaz\MagazStore\obj\Debug\MagazStore.pdb
